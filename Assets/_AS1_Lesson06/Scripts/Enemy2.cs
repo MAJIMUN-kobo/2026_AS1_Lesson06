@@ -1,4 +1,3 @@
-using UnityEditor.ShaderGraph.Internal;
 using UnityEngine;
 
 /* 「敵(Enemy2)」キャラクターのクラス
@@ -47,7 +46,7 @@ public class Enemy2 : MonoBehaviour
         // Sin(角度 * (波の速さ / 振動幅)) * 振動幅
 
         // 座標を更新する
-        transform.Translate(-moveSpeed * Time.deltaTime, sy * Time.deltaTime, 0);
+        transform.Translate(-sx * Time.deltaTime, sy * Time.deltaTime, 0);
     }
 
 
