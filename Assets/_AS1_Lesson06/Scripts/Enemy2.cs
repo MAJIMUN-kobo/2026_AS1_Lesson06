@@ -5,7 +5,6 @@ using UnityEngine;
  * ■　やること
  *      - 縦に波打つように左へ移動する
  *      - 弾に当たると「死亡」
- *      
  * ＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝
  */
 public class Enemy2 : MonoBehaviour
