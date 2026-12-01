@@ -16,7 +16,7 @@ public class Player : MonoBehaviour
     // === 変数の宣言（フィールド）
     public GameObject bulletPrefab;     // 弾丸のプレハブの変数
 
-    private float moveSpeed = 1.0f;
+    private float moveSpeed = 5.0f;
 
     /// <summary>
     /// 初期化処理メソッド
